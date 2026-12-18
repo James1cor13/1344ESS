@@ -50,7 +50,7 @@ h1{margin:0 0 10px;font-size:clamp(38px,5.4vw,76px)}
 #overview p{gap:9px;font-size:clamp(15px,1.4vw,20px);color:#48586a;margin:0 0 26px}
 i{width:4px;height:4px;border-radius:50%;background:#78828c;margin:0 4px}
 figure{margin:0;min-width:0}
-#overview img{aspect-ratio:2.58;object-fit:cover;object-position:center top}
+#overview img{aspect-ratio:2.58;object-fit:cover;object-position:center center}
 figure a:after{font:24px/42px system-ui;text-align:center;width:42px;padding:0;border-radius:4px}
 section{padding:48px 0}
 h2{font-size:clamp(33px,3.3vw,46px);margin-bottom:22px}
