@@ -130,3 +130,4 @@ figure{margin-bottom:12pt}
 td,th,dd,dt,.resources a{padding:5pt 0}
 td,th,dd,dt,.resources a,em,figcaption,.note{font-size:9pt}
 }
+@media print{#specifications{break-before:page}#overview img{aspect-ratio:auto}}
